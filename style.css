@@ -1,0 +1,482 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fc;
+    color: #172033;
+    line-height: 1.7;
+}
+
+/* NAVBAR */
+.navbar {
+    min-height: 75px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #00000010;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 800;
+    color: #102c56;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #28364c;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #0879e8;
+}
+
+/* HOME HERO */
+.hero {
+    min-height: 540px;
+    background: linear-gradient(120deg, #0647a6, #087be7);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 75px 10%;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #075cb5;
+    margin-bottom: 12px;
+}
+
+.hero .tag {
+    color: #b8e3ff;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #d2eaff;
+}
+
+.description {
+    font-size: 17px;
+    max-width: 620px;
+    color: #e5efff;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.primary {
+    background: white;
+    color: #0753ad;
+}
+
+.outline {
+    color: white;
+    border: 1px solid white;
+    background: transparent;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px #00000025;
+}
+
+/* PROFILE PHOTO */
+.profile-box {
+    width: 220px;
+    height: 220px;
+    min-width: 220px;
+    border: 2px solid #9bcfff;
+    border-radius: 25px;
+    overflow: hidden;
+    background: #2586d8;
+    box-shadow: 0 10px 30px #002d6d55;
+}
+
+.profile-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* PORTFOLIO SECTIONS */
+.section {
+    padding: 75px 10%;
+    scroll-margin-top: 80px;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #142746;
+}
+
+.section-description {
+    color: #69778c;
+    margin-bottom: 30px;
+}
+
+/* ABOUT CARDS */
+.two-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.info-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px #152e5010;
+    border: 1px solid #e7edf5;
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+    color: #123d77;
+}
+
+.info-card h4 {
+    margin-bottom: 8px;
+    color: #263e61;
+}
+
+.info-card p {
+    color: #58677d;
+    margin-bottom: 8px;
+}
+
+.info-card a {
+    color: #0879e8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SKILLS */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.skill-card {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 14px;
+    border-bottom: 4px solid #0879e8;
+    box-shadow: 0 5px 20px #0000000d;
+}
+
+.skill-card h3 {
+    color: #075cb5;
+    font-size: 23px;
+}
+
+.skill-card p {
+    color: #68778c;
+    margin-top: 8px;
+}
+
+/* PROJECT */
+.project-card {
+    margin-top: 25px;
+}
+
+/* COMPLETE WEBSITE DOWNLOAD */
+.download-website {
+    text-align: center;
+    padding: 55px 20px;
+    background: linear-gradient(120deg, #0647a6, #087be7);
+    color: white;
+}
+
+.download-website h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.download-website p {
+    margin-bottom: 25px;
+    color: #e5efff;
+}
+
+.website-download-btn {
+    background: white;
+    color: #0753ad;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.website-download-btn:hover {
+    background: #dcecff;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+footer {
+    background: #102c56;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESUME AND BIODATA */
+.document-page {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 30px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #075cb5;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.document-header {
+    text-align: center;
+    padding: 35px 20px;
+    background: linear-gradient(120deg, #0647a6, #087be7);
+    color: white;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.document-header img {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-bottom: 12px;
+}
+
+.document-header h1 {
+    font-size: 30px;
+}
+
+.document-header h3 {
+    color: #d9eaff;
+}
+
+.document-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px #0000000c;
+    border: 1px solid #e6edf5;
+}
+
+.document-card h2 {
+    color: #075cb5;
+    font-size: 22px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e5edf7;
+    padding-bottom: 8px;
+}
+
+.document-card h3 {
+    color: #203c62;
+    margin-bottom: 8px;
+}
+
+.document-card h4 {
+    color: #075cb5;
+    margin-bottom: 10px;
+}
+
+.document-card p {
+    color: #536176;
+    margin: 7px 0;
+}
+
+.biodata-list p {
+    padding: 9px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+/* DOCUMENT DOWNLOAD BUTTON */
+.print-btn {
+    background: #075cb5;
+    color: white;
+    margin: 15px 0;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .profile-box {
+        width: 170px;
+        height: 170px;
+        min-width: 170px;
+    }
+
+    .section {
+        padding: 50px 7%;
+    }
+
+    .section h2 {
+        font-size: 29px;
+    }
+
+    .two-cards,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .document-page {
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    .download-website h2 {
+        font-size: 24px;
+    }
+}
+
+/* PRINT COMPLETE WEBSITE OR DOCUMENT */
+@media print {
+
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    body {
+        background: white !important;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    /* Homepage print */
+    .navbar {
+        position: static;
+    }
+
+    .download-website {
+        display: none !important;
+    }
+
+    .hero,
+    .section,
+    .info-card,
+    .skill-card,
+    .project-card {
+        break-inside: avoid;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    footer {
+        display: block;
+    }
+
+    /* Resume and biodata print */
+    .document-page {
+        margin: 0;
+        padding: 0;
+        max-width: 100%;
+    }
+
+    .back-link,
+    .print-btn {
+        display: none !important;
+    }
+
+    .document-header,
+    .document-card {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+}
